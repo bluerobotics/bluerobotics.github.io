@@ -5,6 +5,8 @@ order: 0
 nav:
 - How to Contribute: how-to-contribute
 - License: license
+
+redirect: https://bluerobotics.com/learn
 ---
 
 # We're working on improving our documentation.

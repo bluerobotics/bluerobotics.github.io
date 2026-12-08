@@ -9,6 +9,8 @@ store-links:
 
 manual-links:
 - BlueROV2: /brov2/
+
+redirect: https://bluerobotics.com/learn/soldering-binder-770-connector/
 ---
 
 # This Page Has Moved

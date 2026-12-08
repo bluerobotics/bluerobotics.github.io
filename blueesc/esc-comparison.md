@@ -11,6 +11,8 @@ nav:
 
 store-links:
 - Basic ESC: http://bluerobotics.com/store/speed-controllers/besc-30-r1/
+
+redirect: https://bluerobotics.com/learn/technical-reference/#speed-controllers-escs
 ---
 
 

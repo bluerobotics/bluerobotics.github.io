@@ -3,6 +3,7 @@ layout: default
 title: Markdown Examples
 order: 0
 permalink: /example/
+canonical_url: https://bluerobotics.com/learn/guide-guide/
 nav:
 - Introduction: introduction
 - - Sub Menu: sub-menu-example

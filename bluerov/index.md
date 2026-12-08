@@ -31,6 +31,8 @@ store-links:
 manual-links:
 - T200 Thrusters: /thrusters/
 - M100 Motor: /thrusters/motors/
+
+redirect: https://bluerobotics.com/store/rov/bluerov2/
 ---
 
 <img src="/assets/images/tutorials/bluerov-manual/michal-rov-banner.png" class="img-responsive" style="max-width:900px" />

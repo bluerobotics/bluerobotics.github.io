@@ -10,6 +10,8 @@ store-links:
 - Low-Light Analog Camera: https://www.bluerobotics.com/store/electronics/low-light-ntsc-camera/
 - Raspberry Pi Camera: https://www.bluerobotics.com/store/electronics/cam-rpi-wide-r1/
 - Low-Light HD USB Camera: http://www.bluerobotics.com/store/electronics/cam-usb-low-light-r1/
+
+redirect: https://bluerobotics.com/product-category/sensors-sonars-cameras/cameras/
 ---
 
 # This Page Has Been Moved

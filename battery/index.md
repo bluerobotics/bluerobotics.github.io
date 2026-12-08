@@ -23,6 +23,8 @@ manual-links:
 - T200 Thruster: /thrusters/t200
 - Basic ESC: /besc/
 - Blue ESC: /bluesc
+
+redirect: https://bluerobotics.com/learn/battery-info/
 ---
 
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>

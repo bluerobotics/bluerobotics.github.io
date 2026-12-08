@@ -3,6 +3,7 @@ layout: tutorial
 title: OpenROV Kit Tutorial
 order: 0
 permalink: /example-tutorial/
+canonical_url: https://bluerobotics.com/learn/guide-guide/
 nav:
 - Introduction: introduction
 - - Tools and Supplies: tools-and-supplies

@@ -3,6 +3,7 @@ layout: default
 title: BlueESC Documentation
 permalink: /bluesc/
 order: 1
+canonical_url: https://bluerobotics.com/store/thrusters/speed-controllers/besc30-r3/
 nav:
 - Introduction: introduction 
 - - Safety: safety
