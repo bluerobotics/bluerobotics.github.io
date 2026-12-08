@@ -2,6 +2,7 @@
 layout: default
 title: WTE Clip Documentation
 permalink: /wteclip/
+canonical_url: https://bluerobotics.com/product-category/watertight-enclosures/
 order: 0
 nav:
 - Introduction: introduction

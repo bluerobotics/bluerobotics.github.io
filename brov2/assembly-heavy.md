@@ -58,7 +58,7 @@ manual-links:
 - Specifications: /brov2/
 - Operations Manual: /brov2/operation/
 
--redirect: https://www.bluerobotics.com/learn/bluerov2-heavy-configuration-retrofit-kit-installation/
+redirect: https://www.bluerobotics.com/learn/bluerov2-heavy-configuration-retrofit-kit-installation/
 
 ---
 

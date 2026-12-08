@@ -7,6 +7,8 @@ nav:
 - Calculator: calculator
 - Example Batteries: example-batteries
 - Learn More: learn-more
+
+redirect: https://bluerobotics.com/guide-tag/calculators/
 ---
 
 # Calculator 

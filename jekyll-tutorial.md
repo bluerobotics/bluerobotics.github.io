@@ -3,6 +3,7 @@ layout: default
 title: Contribution Tutorial
 order: 0
 permalink: /jekyll-tutorial/
+canonical_url: https://bluerobotics.com/learn/guide-guide/
 nav:
 - Introduction: introduction
 - Forking the Repository: forking-the-repository
